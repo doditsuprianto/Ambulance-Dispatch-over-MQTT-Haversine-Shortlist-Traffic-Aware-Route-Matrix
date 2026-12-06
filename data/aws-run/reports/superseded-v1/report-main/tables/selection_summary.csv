@@ -1,0 +1,7 @@
+quantity,value,share,wilson_95_ci
+calls,30,,
+calls with a selected driver,30,,
+selected driver is the straight-line nearest,19/30,63.3 %,45.5 to 78.1 %
+selected driver has the smallest ETA of the routed drivers,30/30,100.0 %,88.6 to 100.0 %
+decided by: eta_seconds,29,96.7 %,
+decided by: route_distance,1,3.3 %,

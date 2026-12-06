@@ -1,0 +1,3 @@
+ts,ts_epoch_ms,run_id,host_cpu_pct,host_cores,process_cpu_pct_of_one_core,rss_mb,event_loop_delay_p99_ms,event_loop_delay_max_ms,db_pool_total,db_pool_waiting
+2026-11-29T13:13:25.041Z,1795958005041,20261129-131323-761-97435,8.12,2,15.05,79,16.41,51.97,1,0
+2026-11-29T13:13:26.040Z,1795958006040,20261129-131323-761-97435,1.01,2,1.75,79,11.2,13.07,1,0

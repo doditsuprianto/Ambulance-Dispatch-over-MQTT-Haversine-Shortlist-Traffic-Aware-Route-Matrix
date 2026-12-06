@@ -1,0 +1,4 @@
+call,run_id,scenario,scenario_call,call_id,eligible_drivers_n,shortlist_size,nearest_driver,nearest_haversine_m,nearest_eta_s,selected_driver,selected_haversine_rank,selected_haversine_m,selected_route_m,selected_eta_s,selected_is_nearest,decided_by,routing_status
+S1C1,20261202-095141-703-148167,1,1,1,10,5,D09,1355,454,D04,2,1672,1886,339,no,eta_seconds,ok
+S1C2,20261202-095141-703-148167,1,2,2,10,5,D05,751,265,D05,1,751,1176,265,yes,eta_seconds,ok
+S1C3,20261202-095141-703-148167,1,3,3,10,5,D05,1255,334,D05,1,1255,1927,334,yes,eta_seconds,ok

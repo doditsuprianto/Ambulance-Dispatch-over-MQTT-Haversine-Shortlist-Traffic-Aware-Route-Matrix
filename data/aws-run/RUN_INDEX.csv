@@ -1,0 +1,49 @@
+folder,run_id,source,label,date,collection,status,used_in_paper,note
+run-20261129-131323-761-97435-kall,20261129-131323-761-97435,logs,kall,2026-11-29,V1,superseded,no,first collection; superseded by the clean re-run of 5 Dec 2026 (host later found saturated by orphan processes)
+run-20261129-135335-241-100876-kall,20261129-135335-241-100876,logs,kall,2026-11-29,V1,superseded,no,first collection; superseded by the clean re-run of 5 Dec 2026 (host later found saturated by orphan processes)
+run-20261129-172353-050-108288-load,20261129-172353-050-108288,logs,load,2026-11-29,V1,superseded,no,first collection; superseded by the clean re-run of 5 Dec 2026 (host later found saturated by orphan processes)
+run-20261202-102850-795-150893-kall,20261202-102850-795-150893,logs,kall,2026-12-02,V1,superseded,no,first collection; superseded by the clean re-run of 5 Dec 2026 (host later found saturated by orphan processes)
+run-20261202-111025-019-151260-load,20261202-111025-019-151260,logs,load,2026-12-02,V1,superseded,no,first collection; superseded by the clean re-run of 5 Dec 2026 (host later found saturated by orphan processes)
+run-20261202-114708-468-151627-load,20261202-114708-468-151627,logs,load,2026-12-02,V1,superseded,no,first collection; superseded by the clean re-run of 5 Dec 2026 (host later found saturated by orphan processes)
+run-20261204-132256-486-180801-delay,20261204-132256-486-180801,logs,delay,2026-12-04,V1,superseded,no,first collection; superseded by the clean re-run of 5 Dec 2026 (host later found saturated by orphan processes)
+run-20261129-111353-326-93270-lab,20261129-111353-326-93270,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-112641-264-93944-lab,20261129-112641-264-93944,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-114249-379-94108-lab,20261129-114249-379-94108,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-114313-965-94108-lab,20261129-114313-965-94108,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-124802-286-95256-lab,20261129-124802-286-95256,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-125031-242-95256-lab,20261129-125031-242-95256,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-125211-511-95256-lab,20261129-125211-511-95256,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-125325-100-95256-lab,20261129-125325-100-95256,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-145541-838-102439-lab,20261129-145541-838-102439,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-145730-333-102439-lab,20261129-145730-333-102439,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-150337-501-103060-lab,20261129-150337-501-103060,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-150449-031-103060-lab,20261129-150449-031-103060,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-150601-035-103060-lab,20261129-150601-035-103060,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-150739-904-103198-lab,20261129-150739-904-103198,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-150848-722-103198-lab,20261129-150848-722-103198,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-151428-674-103752-lab,20261129-151428-674-103752,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-151607-602-103752-lab,20261129-151607-602-103752,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-151736-402-103752-lab,20261129-151736-402-103752,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261129-152103-121-103752-lab,20261129-152103-121-103752,lab,lab,2026-11-29,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-074233-767-147024-lab,20261202-074233-767-147024,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-074516-290-147024-lab,20261202-074516-290-147024,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-074857-740-147024-lab,20261202-074857-740-147024,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-075219-614-147024-lab,20261202-075219-614-147024,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-083439-413-148167-lab,20261202-083439-413-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-083721-210-148167-lab,20261202-083721-210-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-084052-298-148167-lab,20261202-084052-298-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-084357-667-148167-lab,20261202-084357-667-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-084626-856-148167-lab,20261202-084626-856-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-084854-728-148167-lab,20261202-084854-728-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-085132-659-148167-lab,20261202-085132-659-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-085458-344-148167-lab,20261202-085458-344-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-085631-855-148167-lab,20261202-085631-855-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-091856-894-148167-lab,20261202-091856-894-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-092137-701-148167-lab,20261202-092137-701-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-092417-908-148167-lab,20261202-092417-908-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-092857-147-148167-lab,20261202-092857-147-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261202-095141-703-148167-lab,20261202-095141-703-148167,lab,lab,2026-12-02,V1+V2,not used,no,development run (in-memory lab or earlier test); not cited by the validated tables
+run-20261205-061345-511-191256-delay2,20261205-061345-511-191256,logs,delay2,2026-12-05,V2,validated,yes,cited by the V2 processed tables
+run-20261205-135327-442-196180-load2,20261205-135327-442-196180,logs,load2,2026-12-05,V2,excluded,no,"load/stress run; no valid resource data, capacity is out of scope"
+run-20261205-133008-970-195773-lab-timeout2,20261205-133008-970-195773,lab,timeout2,2026-12-05,V2,validated,yes,cited by the V2 processed tables
+run-20261205-134518-896-195773-lab-fault2,20261205-134518-896-195773,lab,fault2,2026-12-05,V2,validated,yes,cited by the V2 processed tables

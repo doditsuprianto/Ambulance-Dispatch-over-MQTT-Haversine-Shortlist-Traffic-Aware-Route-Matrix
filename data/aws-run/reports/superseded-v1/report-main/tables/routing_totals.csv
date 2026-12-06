@@ -1,0 +1,7 @@
+quantity,value
+selection rounds,30
+route matrix requests (dispatch),30
+requests with an error,0
+routes requested,150
+routes with data,150
+map geometry requests (not part of the dispatch decision),0

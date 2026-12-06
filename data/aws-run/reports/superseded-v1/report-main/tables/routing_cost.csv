@@ -1,0 +1,3 @@
+case,routes,cost_USD
+routes requested with the shortlist,150,0.075
+routes if every eligible driver were routed (analytical),300,0.15

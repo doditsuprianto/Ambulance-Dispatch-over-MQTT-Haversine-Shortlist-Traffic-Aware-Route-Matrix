@@ -1,0 +1,32 @@
+# secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+# raw material that must not be published
+*.pcap
+*.pcapng
+capture.tsv
+candidates.csv
+events.jsonl
+*.geojson
+*.tar.gz
+# editor / OS
+.DS_Store
+Thumbs.db
+
+# database dumps and backups contain personal data: never commit them
+# (commit a schema-only file such as db/schema.sql instead)
+*.dump
+*.backup
+backup*.sql
+*_backup.sql
+*_dump.sql
+
+# Android / web build secrets and local files
+google-services.json
+local.properties
+*.jks
+*.keystore
+keystore.properties

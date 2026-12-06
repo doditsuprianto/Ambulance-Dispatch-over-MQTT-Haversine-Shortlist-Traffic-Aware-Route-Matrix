@@ -1,0 +1,2 @@
+quantity,n,mean,sd,ci95_low,ci95_high,median,p95,min,max
+request latency (ms),30,184.487,53.156,164.638,204.335,170.184,220.919,154.042,447.797

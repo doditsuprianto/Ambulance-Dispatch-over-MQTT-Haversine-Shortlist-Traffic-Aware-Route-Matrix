@@ -1,0 +1,2 @@
+ts,ts_epoch_ms,run_id,call_id,request_id,scenario_id,scenario_call,patient_id,received_at,outcome,total_ms,patient_lookup_ms,insert_call_ms,drivers_query_ms,stage1_ms,routing_ms,stage2_ms,update_call_ms,publish_ms,db_queries,db_acquire_ms,db_exec_ms,db_pool_max,db_pool_total,db_pool_waiting
+2026-11-29T11:14:01.377Z,1795950841377,20261129-111353-326-93270,1,lab.20261129-111353-326-93270.s1.c1,1,1,1,2026-11-29T11:14:01.044Z,offered,332.663,0.272,0.111,0.117,0.549,320.09,0.207,0.113,1.099,0,0,0,,,

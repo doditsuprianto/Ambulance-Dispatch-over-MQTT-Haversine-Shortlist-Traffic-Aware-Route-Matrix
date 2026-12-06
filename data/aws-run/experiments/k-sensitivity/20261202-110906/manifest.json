@@ -1,0 +1,9 @@
+{
+  "tool": "tools/k-sensitivity.js",
+  "created_iso": "2026-12-02T11:09:06.092Z",
+  "points": 30,
+  "synthetic_routing": false,
+  "recorded_runs": [
+    "logs/run-20261202-102850-795-150893-kall/events.jsonl"
+  ]
+}

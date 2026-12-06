@@ -1,0 +1,1 @@
+ts,ts_epoch_ms,run_id,call_id,request_id,scenario_id,scenario_call,round,purpose,request_no,requested_at,api,region,travel_mode,optimize_for,direction,depart_now,departure_time,traffic_option,elements,elements_ok,latency_ms,http_status,attempts,pricing_bucket,data_source,aws_request_id,error,fault_injection

@@ -1,0 +1,2 @@
+quantity,n,mean,sd,ci95_low,ci95_high,median,p95,min,max
+client round trip (ms),30,838.062,63.775,814.248,861.875,821.289,884.636,799.731,1155.006

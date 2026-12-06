@@ -1,0 +1,6 @@
+quantity,n,mean,sd,ci95_low,ci95_high,median,p95,min,max
+host CPU (%),1766,43.821,44.94,41.723,45.918,50.25,100.0,0.0,100.0
+service CPU (% of one core),1766,0.521,0.681,0.489,0.552,0.37,1.25,0.15,15.68
+service resident memory (MB),1766,73.198,4.692,72.979,73.417,71.0,82.0,68.0,83.0
+event-loop delay p99 (ms),1766,10.625,1.249,10.567,10.683,10.17,11.26,10.08,31.26
+queries waiting for a connection,1766,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

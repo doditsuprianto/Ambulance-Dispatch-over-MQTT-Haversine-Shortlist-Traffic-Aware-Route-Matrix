@@ -1,0 +1,2 @@
+run_id,scenario,calls,median_ms,min_ms,max_ms,delay_variation_ms,tiphon_delay_class
+20261202-095141-703-148167,1,3,179.402,177.02,237.501,,3 (high)

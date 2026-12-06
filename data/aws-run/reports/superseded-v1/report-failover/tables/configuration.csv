@@ -1,0 +1,22 @@
+setting,20261202-095141-703-148167
+started,2026-12-02T09:51:41.725Z
+application,ambulance-service 3.0.0
+git commit,unknown
+Node.js,v20.20.2
+operating system,Linux 7.0.0-1018-aws x64
+CPU,Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+CPU cores,2
+memory (GB),0.9
+data storage,memory
+protocol profile,english
+synthetic routing,no
+routing provider,aws
+Amazon Location Routes API,v2
+AWS Region,ap-southeast-2
+travel mode,Car
+routing objective,FastestRoute
+route direction,driver_to_patient
+shortlist size k,5
+offer timeout (ms),20000
+missing-route policy,retain
+offer reservation,no

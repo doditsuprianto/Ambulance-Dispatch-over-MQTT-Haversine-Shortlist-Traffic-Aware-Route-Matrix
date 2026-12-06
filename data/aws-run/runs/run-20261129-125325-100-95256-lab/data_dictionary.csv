@@ -1,0 +1,226 @@
+file,column,unit,description
+processing.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+processing.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+processing.csv,run_id,,Identifier of the service run that produced the row
+processing.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+processing.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+processing.csv,scenario_id,,Test scenario number supplied by the test client
+processing.csv,scenario_call,,Call number inside the scenario supplied by the test client
+processing.csv,patient_id,,Patient identifier from the request
+processing.csv,received_at,ISO 8601 UTC,Time the call message was received from the broker
+processing.csv,outcome,,"offered, or the failure status reached while processing the request"
+processing.csv,total_ms,ms,Message receipt to end of processing (the offer has been handed to the MQTT client)
+processing.csv,patient_lookup_ms,ms,Database query: patient name
+processing.csv,insert_call_ms,ms,Database query: insert the call
+processing.csv,drivers_query_ms,ms,Database query: available drivers
+processing.csv,stage1_ms,ms,Stage 1: Haversine distance and shortlist
+processing.csv,routing_ms,ms,Stage 2: Amazon Location route matrix request(s)
+processing.csv,stage2_ms,ms,Stage 2: ranking of the shortlist
+processing.csv,update_call_ms,ms,Database query: record the offer
+processing.csv,publish_ms,ms,Handing the offer to the MQTT client
+processing.csv,db_queries,count,Number of instrumented database queries
+processing.csv,db_acquire_ms,ms,Time waiting for a pooled database connection (part of the database steps)
+processing.csv,db_exec_ms,ms,Query execution including network round trip (part of the database steps)
+processing.csv,db_pool_max,count,Configured connection pool size
+processing.csv,db_pool_total,count,Open connections when processing ended
+processing.csv,db_pool_waiting,count,Queries waiting for a connection when processing ended
+dispatch_rounds.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+dispatch_rounds.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+dispatch_rounds.csv,run_id,,Identifier of the service run that produced the row
+dispatch_rounds.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+dispatch_rounds.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+dispatch_rounds.csv,scenario_id,,Test scenario number supplied by the test client
+dispatch_rounds.csv,scenario_call,,Call number inside the scenario supplied by the test client
+dispatch_rounds.csv,round,,"Selection round of the call, starting at 1"
+dispatch_rounds.csv,trigger,,"initial, timeout, reject or issue"
+dispatch_rounds.csv,fleet_category,,Fleet category searched
+dispatch_rounds.csv,eligible_drivers,count,n: available drivers that took part in Stage 1
+dispatch_rounds.csv,shortlist_k,count or all,Configured shortlist size k
+dispatch_rounds.csv,shortlist_size,count,"Drivers sent to the route matrix: min(k, n)"
+dispatch_rounds.csv,excluded_driver_ids,,Drivers excluded because they rejected or timed out (semicolon separated)
+dispatch_rounds.csv,selected_driver_id,,Driver selected in this round (empty if none)
+dispatch_rounds.csv,selected_haversine_rank,,Stage 1 rank of the selected driver (1 = nearest in a straight line)
+dispatch_rounds.csv,tie_break,,Criterion that separated the first and second candidate
+dispatch_rounds.csv,missing_route_policy,,retain or discard
+dispatch_rounds.csv,routing_status,,"ok, partial or failed"
+dispatch_rounds.csv,routing_requests,count,Route matrix requests sent
+dispatch_rounds.csv,elements_requested,routes,Origin-destination pairs requested (billing unit)
+dispatch_rounds.csv,elements_ok,routes,Pairs with route data
+dispatch_rounds.csv,elements_missing,routes,Pairs without route data
+dispatch_rounds.csv,routing_latency_ms,ms,Duration of the routing step
+dispatch_rounds.csv,fault_injection,,"Injected routing fault, empty in normal operation"
+candidates.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+candidates.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+candidates.csv,run_id,,Identifier of the service run that produced the row
+candidates.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+candidates.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+candidates.csv,scenario_id,,Test scenario number supplied by the test client
+candidates.csv,scenario_call,,Call number inside the scenario supplied by the test client
+candidates.csv,round,,Selection round
+candidates.csv,driver_id,,Driver identifier
+candidates.csv,patient_latitude,degrees,Patient position (empty if LOG_COORDINATES=false)
+candidates.csv,patient_longitude,degrees,Patient position (empty if LOG_COORDINATES=false)
+candidates.csv,driver_latitude,degrees,Driver position used for the decision (empty if LOG_COORDINATES=false)
+candidates.csv,driver_longitude,degrees,Driver position used for the decision (empty if LOG_COORDINATES=false)
+candidates.csv,haversine_m,m,Straight-line distance
+candidates.csv,haversine_rank,,Rank by straight-line distance
+candidates.csv,shortlisted,yes/no,Sent to the route matrix
+candidates.csv,route_data,yes/no/not_queried,Whether route data were obtained
+candidates.csv,route_distance_m,m,Road distance returned by Amazon Location
+candidates.csv,eta_s,s,Travel time returned by Amazon Location (empty without route data)
+candidates.csv,eta_source,,"Origin of the travel time (API version and departure setting, or estimate)"
+candidates.csv,route_error,,Error code for a pair without route data
+candidates.csv,final_rank,,Rank after Stage 2
+candidates.csv,selected,yes/no,Driver that received the offer in this round
+routing_requests.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+routing_requests.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+routing_requests.csv,run_id,,Identifier of the service run that produced the row
+routing_requests.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+routing_requests.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+routing_requests.csv,scenario_id,,Test scenario number supplied by the test client
+routing_requests.csv,scenario_call,,Call number inside the scenario supplied by the test client
+routing_requests.csv,round,,Selection round
+routing_requests.csv,purpose,,dispatch (used for the decision) or map_geometry (drawing only)
+routing_requests.csv,request_no,,Request number within the round (more than 1 only for large fleets)
+routing_requests.csv,requested_at,ISO 8601 UTC,Time the request was sent
+routing_requests.csv,api,,Routing API used
+routing_requests.csv,region,,AWS region
+routing_requests.csv,travel_mode,,Travel mode requested
+routing_requests.csv,optimize_for,,Routing objective requested (API v2)
+routing_requests.csv,direction,,driver_to_patient or patient_to_driver
+routing_requests.csv,depart_now,yes/no,DepartNow was sent
+routing_requests.csv,departure_time,ISO 8601 UTC,Departure time sent (empty with DepartNow)
+routing_requests.csv,traffic_option,,Traffic option sent (API v2); not_sent = service default
+routing_requests.csv,elements,routes,Origin-destination pairs in the request
+routing_requests.csv,elements_ok,routes,Pairs with route data
+routing_requests.csv,latency_ms,ms,Round-trip time of the request seen by the service
+routing_requests.csv,http_status,,HTTP status of the response
+routing_requests.csv,attempts,count,SDK attempts (configured to 1)
+routing_requests.csv,pricing_bucket,,Pricing bucket reported by Amazon Location (API v2)
+routing_requests.csv,data_source,,"Map data provider, when the API reports it (API v1)"
+routing_requests.csv,aws_request_id,,AWS request identifier
+routing_requests.csv,error,,"Request error, empty on success"
+routing_requests.csv,fault_injection,,"Injected routing fault, empty in normal operation"
+offer_events.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+offer_events.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+offer_events.csv,run_id,,Identifier of the service run that produced the row
+offer_events.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+offer_events.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+offer_events.csv,scenario_id,,Test scenario number supplied by the test client
+offer_events.csv,scenario_call,,Call number inside the scenario supplied by the test client
+offer_events.csv,event,,"offered, timeout, accept, reject, issue or complete"
+offer_events.csv,driver_id,,Driver concerned
+offer_events.csv,offer_no,,Offer number within the call
+offer_events.csv,round,,Selection round of an offer
+offer_events.csv,trigger,,Why the offer was made
+offer_events.csv,eta_s,s,ETA sent with the offer
+offer_events.csv,eta_source,,Origin of that ETA
+offer_events.csv,timeout_ms,ms,Configured confirmation timeout
+offer_events.csv,stale,yes/no,Response ignored because the offer was no longer valid
+offer_events.csv,ms_since_offer,ms,Time since the corresponding offer
+offer_events.csv,ms_since_request,ms,Time since the call message was received
+status_events.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+status_events.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+status_events.csv,run_id,,Identifier of the service run that produced the row
+status_events.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+status_events.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+status_events.csv,scenario_id,,Test scenario number supplied by the test client
+status_events.csv,scenario_call,,Call number inside the scenario supplied by the test client
+status_events.csv,status,,New status
+status_events.csv,reason,,Reason
+mqtt_messages.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+mqtt_messages.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+mqtt_messages.csv,run_id,,Identifier of the service run that produced the row
+mqtt_messages.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+mqtt_messages.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+mqtt_messages.csv,scenario_id,,Test scenario number supplied by the test client
+mqtt_messages.csv,scenario_call,,Call number inside the scenario supplied by the test client
+mqtt_messages.csv,direction,in/out,in: received from the broker; out: published by the service
+mqtt_messages.csv,topic,,MQTT topic
+mqtt_messages.csv,bytes,bytes,Payload size
+mqtt_messages.csv,qos,,QoS of the message
+mqtt_messages.csv,puback_ms,ms,Publish to broker acknowledgement (outgoing QoS 1 messages)
+resources.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+resources.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+resources.csv,run_id,,Identifier of the service run that produced the row
+resources.csv,host_cpu_pct,%,CPU utilisation of all cores of the host
+resources.csv,host_cores,count,Logical CPU cores
+resources.csv,process_cpu_pct_of_one_core,%,Service process CPU relative to one core
+resources.csv,rss_mb,MB,Resident memory of the service process
+resources.csv,event_loop_delay_p99_ms,ms,99th percentile of the Node.js event-loop delay in the interval
+resources.csv,event_loop_delay_max_ms,ms,Largest event-loop delay in the interval
+resources.csv,db_pool_total,count,Open database connections
+resources.csv,db_pool_waiting,count,Queries waiting for a database connection
+errors.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+errors.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+errors.csv,run_id,,Identifier of the service run that produced the row
+errors.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+errors.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+errors.csv,scenario_id,,Test scenario number supplied by the test client
+errors.csv,scenario_call,,Call number inside the scenario supplied by the test client
+errors.csv,source,,Component
+errors.csv,topic,,"MQTT topic, if any"
+errors.csv,message,,Description
+markers.csv,ts,ISO 8601 UTC,Time the event was recorded by the service (millisecond resolution)
+markers.csv,ts_epoch_ms,ms,The same instant as milliseconds since 1970-01-01 UTC
+markers.csv,run_id,,Identifier of the service run that produced the row
+markers.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+markers.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+markers.csv,scenario_id,,Test scenario number supplied by the test client
+markers.csv,scenario_call,,Call number inside the scenario supplied by the test client
+markers.csv,marker,,Marker name
+markers.csv,detail,,Details
+call_summary.csv,run_id,,Service run
+call_summary.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+call_summary.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+call_summary.csv,scenario_id,,Test scenario number supplied by the test client
+call_summary.csv,scenario_call,,Call number inside the scenario supplied by the test client
+call_summary.csv,patient_id,,Patient identifier
+call_summary.csv,received_at,ISO 8601 UTC,Call message received
+call_summary.csv,processing_outcome,,Result of processing the request
+call_summary.csv,processing_ms,ms,Message receipt to offer handed to the MQTT client (service-side delay)
+call_summary.csv,final_status,,Last call status seen by the service
+call_summary.csv,rounds,count,Selection rounds
+call_summary.csv,offers,count,Offers sent
+call_summary.csv,timeouts,count,Offers that timed out
+call_summary.csv,rejections,count,Offers rejected or returned because of an issue
+call_summary.csv,first_offer_at,ISO 8601 UTC,First offer
+call_summary.csv,ms_to_first_offer,ms,Call receipt to first offer
+call_summary.csv,accepted_at,ISO 8601 UTC,Acceptance
+call_summary.csv,ms_to_accept,ms,Call receipt to acceptance
+call_summary.csv,eligible_drivers,count,n in the first round
+call_summary.csv,shortlist_size,count,Drivers routed in the first round
+call_summary.csv,first_driver_id,,Driver selected in the first round
+call_summary.csv,final_driver_id,,Driver of the last offer
+call_summary.csv,first_haversine_m,m,Straight-line distance of the first selected driver
+call_summary.csv,first_haversine_rank,,Straight-line rank of the first selected driver
+call_summary.csv,first_is_haversine_nearest,yes/no,First selected driver is also the straight-line nearest
+call_summary.csv,first_route_distance_m,m,Road distance of the first selected driver
+call_summary.csv,first_eta_s,s,ETA of the first selected driver
+call_summary.csv,nearest_eta_s,s,ETA of the straight-line nearest driver in the first round
+call_summary.csv,first_min_eta_s,s,Smallest ETA among routed drivers in the first round
+call_summary.csv,first_has_min_eta,yes/no,First selected driver has that smallest ETA
+call_summary.csv,first_tie_break,,Deciding criterion in the first round
+call_summary.csv,first_routing_status,,Routing status in the first round
+call_summary.csv,first_routing_ms,ms,Routing duration in the first round
+call_summary.csv,routing_requests,count,Route matrix requests over all rounds
+call_summary.csv,elements_requested,routes,Routes requested over all rounds (shortlist design)
+call_summary.csv,elements_all_drivers,routes,Routes that querying every eligible driver would have requested
+call_summary.csv,selected_without_route_data,count,Rounds in which the selected driver had no route data
+call_summary.csv,fault_injection,,Injected routing fault
+offers.csv,run_id,,Service run
+offers.csv,call_id,,Call identifier assigned by the database (empty if the call was not recorded)
+offers.csv,request_id,,"Client-supplied correlation identifier, if the request carried one"
+offers.csv,scenario_id,,Test scenario number supplied by the test client
+offers.csv,scenario_call,,Call number inside the scenario supplied by the test client
+offers.csv,offer_no,,Offer number within the call
+offers.csv,round,,Selection round
+offers.csv,trigger,,"initial, timeout, reject or issue"
+offers.csv,driver_id,,Driver offered
+offers.csv,offered_at,ISO 8601 UTC,Offer time
+offers.csv,ms_since_request,ms,Call receipt to this offer
+offers.csv,eta_s,s,ETA sent with the offer
+offers.csv,eta_source,,Origin of that ETA
+offers.csv,outcome,,"accept, reject, issue, timeout, cancelled or open"
+offers.csv,outcome_at,ISO 8601 UTC,Time of the outcome
+offers.csv,ms_offer_to_outcome,ms,Offer to outcome

@@ -1,0 +1,28 @@
+2026-12-05T13:54:24.913Z Stress test 20261205-135423 | stages 10,25,50,75,100 | repeats 3 | window 35 s | driver response: none
+2026-12-05T13:54:24.920Z Fleet PSC: { total: 11, available: 10 }
+2026-12-05T13:54:26.227Z Repeat 1 stage 1: publishing 10 concurrent call(s)
+2026-12-05T13:55:02.013Z   recorded 10/10 | assigned in window 10, late 0, never 0 | offers 20 (re-offers 10)
+2026-12-05T13:55:02.015Z   status at window end: WAITING_FOR_DRIVER=10
+2026-12-05T13:55:02.015Z   per-call latency ms: min 1820 median 2630.5 p95 2841 max 2908
+2026-12-05T13:55:02.206Z   cool-down 180 s
+2026-12-05T13:58:04.095Z Repeat 1 stage 2: publishing 25 concurrent call(s)
+2026-12-05T13:58:39.889Z   recorded 25/25 | assigned in window 25, late 0, never 0 | offers 50 (re-offers 25)
+2026-12-05T13:58:39.889Z   status at window end: WAITING_FOR_DRIVER=25
+2026-12-05T13:58:39.889Z   per-call latency ms: min 1832 median 2537 p95 3154 max 3202
+2026-12-05T13:58:40.083Z   cool-down 180 s
+2026-12-05T14:01:41.962Z Repeat 1 stage 3: publishing 50 concurrent call(s)
+2026-12-05T14:02:17.749Z   recorded 50/50 | assigned in window 50, late 0, never 0 | offers 100 (re-offers 50)
+2026-12-05T14:02:17.749Z   status at window end: WAITING_FOR_DRIVER=50
+2026-12-05T14:02:17.750Z   per-call latency ms: min 2359 median 4330 p95 4961 max 5024
+2026-12-05T14:02:17.953Z   cool-down 180 s
+2026-12-05T14:05:19.835Z Repeat 1 stage 4: publishing 75 concurrent call(s)
+2026-12-05T14:05:55.619Z   recorded 75/75 | assigned in window 75, late 0, never 0 | offers 150 (re-offers 75)
+2026-12-05T14:05:55.619Z   status at window end: WAITING_FOR_DRIVER=75
+2026-12-05T14:05:55.619Z   per-call latency ms: min 2759 median 4652 p95 6171 max 6247
+2026-12-05T14:05:55.815Z   cool-down 180 s
+2026-12-05T14:08:57.743Z Repeat 1 stage 5: publishing 100 concurrent call(s)
+2026-12-05T14:09:33.523Z   recorded 100/100 | assigned in window 100, late 0, never 0 | offers 200 (re-offers 100)
+2026-12-05T14:09:33.523Z   status at window end: WAITING_FOR_DRIVER=100
+2026-12-05T14:09:33.523Z   per-call latency ms: min 3028 median 5920.5 p95 7690 max 7829
+2026-12-05T14:09:33.733Z   cool-down 180 s
+2026-12-05T14:12:35.612Z Repeat 2 stage 1: publishing 10 concurrent call(s)

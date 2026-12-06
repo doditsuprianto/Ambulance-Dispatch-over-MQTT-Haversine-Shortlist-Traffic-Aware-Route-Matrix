@@ -1,0 +1,2 @@
+quantity,n,mean,sd,ci95_low,ci95_high,median,p95,min,max
+CPUUtilization (%),11,99.952,0.12,99.871,100.032,99.995,99.996,99.594,99.996

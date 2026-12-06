@@ -1,0 +1,7 @@
+2026-11-29T17:40:49.679Z Stress test 20261129-174047 | stages 25 | repeats 1 | window 35 s | driver response: none
+2026-11-29T17:40:49.684Z Fleet PSC: { total: 10, available: 10 }
+2026-11-29T17:40:50.979Z Repeat 1 stage 1: publishing 25 concurrent call(s)
+2026-11-29T17:41:26.775Z   recorded 25/25 | assigned in window 25, late 0, never 0 | offers 50 (re-offers 25)
+2026-11-29T17:41:26.775Z   status at window end: WAITING_FOR_DRIVER=25
+2026-11-29T17:41:26.776Z   per-call latency ms: min 2484 median 3703 p95 4039 max 4040
+2026-11-29T17:41:26.968Z Results written to results/stress/20261129-174047

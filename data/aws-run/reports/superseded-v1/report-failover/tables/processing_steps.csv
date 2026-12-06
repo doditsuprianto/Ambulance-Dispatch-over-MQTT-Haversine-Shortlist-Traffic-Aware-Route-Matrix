@@ -1,0 +1,9 @@
+quantity,n,mean,sd,ci95_low,ci95_high,median,p95,min,max
+database: patient name,3,0.087,0.006,0.071,0.103,0.085,0.093,0.082,0.094
+database: insert call,3,0.011,0.006,-0.003,0.024,0.008,0.016,0.007,0.017
+database: available drivers,3,0.019,0.001,0.016,0.022,0.018,0.02,0.018,0.02
+Stage 1: Haversine shortlist,3,0.154,0.002,0.148,0.159,0.153,0.156,0.152,0.156
+Stage 2: route matrix request,3,193.061,34.425,107.543,278.579,174.234,226.938,172.155,232.794
+Stage 2: ranking,3,0.071,0.003,0.064,0.078,0.072,0.073,0.068,0.073
+database: record offer,3,0.009,0.001,0.007,0.011,0.009,0.01,0.008,0.01
+hand offer to MQTT client,3,0.109,0.004,0.101,0.118,0.109,0.113,0.106,0.113

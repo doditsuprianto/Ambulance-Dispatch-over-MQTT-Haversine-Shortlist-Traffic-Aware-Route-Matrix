@@ -1,0 +1,16 @@
+repeat,stage,concurrent_calls,duration_s,samples,host_cpu_mean_pct,host_cpu_max_pct,service_cpu_mean_pct_core,service_cpu_max_pct_core,cloudwatch_points,cloudwatch_cpu_mean_pct,cloudwatch_cpu_max_pct,cloudwatch_note
+1,1,10,35.7,35,100.0,100.0,2.47,19.17,0,,,period longer than the stage
+1,2,25,35.7,36,100.0,100.0,3.36,32.47,0,,,period longer than the stage
+1,3,50,35.7,36,100.0,100.0,4.63,33.48,1,100.0,99.99866507588243,period longer than the stage
+1,4,75,35.7,35,100.0,100.0,5.86,33.21,0,,,period longer than the stage
+1,5,100,35.7,35,100.0,100.0,8.38,32.17,0,,,period longer than the stage
+2,1,10,35.7,36,100.0,100.0,1.71,18.32,0,,,period longer than the stage
+2,2,25,35.7,36,100.0,100.0,3.29,33.32,1,100.0,99.99500309097675,period longer than the stage
+2,3,50,35.7,35,100.0,100.0,4.6,30.65,0,,,period longer than the stage
+2,4,75,35.7,36,100.0,100.0,5.81,33.45,0,,,period longer than the stage
+2,5,100,35.7,35,100.0,100.0,7.96,32.83,1,100.0,99.99533458538086,period longer than the stage
+3,1,10,35.7,36,100.0,100.0,2.13,17.87,0,,,period longer than the stage
+3,2,25,35.7,36,100.0,100.0,3.31,33.97,0,,,period longer than the stage
+3,3,50,35.7,35,100.0,100.0,4.54,28.33,0,,,period longer than the stage
+3,4,75,35.7,36,100.0,100.0,6.17,31.21,1,100.0,99.99599791977298,period longer than the stage
+3,5,100,35.7,36,100.0,100.0,7.31,31.5,0,,,period longer than the stage

@@ -1,0 +1,2 @@
+ts,ts_epoch_ms,run_id,call_id,request_id,scenario_id,scenario_call,status,reason
+2026-11-29T11:15:59.497Z,1795950959497,20261129-111353-326-93270,1,lab.20261129-111353-326-93270.s1.c1,1,1,CANCELLED,patient

@@ -1,0 +1,2 @@
+api,region,travel_mode,optimize_for,direction,depart_now,departure_time_sent,traffic_option,pricing_bucket,requests
+amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,yes,no,not_sent,Core,1560

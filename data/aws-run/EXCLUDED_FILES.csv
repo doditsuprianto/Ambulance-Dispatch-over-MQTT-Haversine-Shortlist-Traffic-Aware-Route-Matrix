@@ -1,0 +1,120 @@
+original_relative_path,reason
+ambulance-service/logs/run-20261129-131323-761-97435-kall/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261129-131323-761-97435-kall/events.jsonl,raw/sensitive or non-data file
+ambulance-service/logs/run-20261129-135335-241-100876-kall/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261129-135335-241-100876-kall/events.jsonl,raw/sensitive or non-data file
+ambulance-service/logs/run-20261129-172353-050-108288-load/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261129-172353-050-108288-load/events.jsonl,raw/sensitive or non-data file
+ambulance-service/logs/run-20261202-102850-795-150893-kall/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261202-102850-795-150893-kall/events.jsonl,raw/sensitive or non-data file
+ambulance-service/logs/run-20261202-111025-019-151260-load/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261202-111025-019-151260-load/events.jsonl,raw/sensitive or non-data file
+ambulance-service/logs/run-20261202-114708-468-151627-load/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261202-114708-468-151627-load/events.jsonl,raw/sensitive or non-data file
+ambulance-service/logs/run-20261204-132256-486-180801-delay/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261204-132256-486-180801-delay/events.jsonl,raw/sensitive or non-data file
+ambulance-service/logs/run-20261205-061345-511-191256-delay2/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261205-061345-511-191256-delay2/events.jsonl,raw/sensitive or non-data file
+ambulance-service/logs/run-20261205-135327-442-196180-load2/candidates.csv,raw/sensitive or non-data file
+ambulance-service/logs/run-20261205-135327-442-196180-load2/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-111353-326-93270-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-111353-326-93270-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-112641-264-93944-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-112641-264-93944-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-114249-379-94108-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-114249-379-94108-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-114313-965-94108-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-114313-965-94108-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-124802-286-95256-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-124802-286-95256-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-125031-242-95256-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-125031-242-95256-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-125211-511-95256-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-125211-511-95256-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-125325-100-95256-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-125325-100-95256-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-145541-838-102439-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-145541-838-102439-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-145730-333-102439-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-145730-333-102439-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150337-501-103060-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150337-501-103060-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150449-031-103060-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150449-031-103060-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150601-035-103060-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150601-035-103060-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150739-904-103198-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150739-904-103198-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150848-722-103198-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-150848-722-103198-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-151428-674-103752-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-151428-674-103752-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-151607-602-103752-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-151607-602-103752-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-151736-402-103752-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-151736-402-103752-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-152103-121-103752-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261129-152103-121-103752-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-074233-767-147024-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-074233-767-147024-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-074516-290-147024-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-074516-290-147024-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-074857-740-147024-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-074857-740-147024-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-075219-614-147024-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-075219-614-147024-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-083439-413-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-083439-413-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-083721-210-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-083721-210-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-084052-298-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-084052-298-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-084357-667-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-084357-667-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-084626-856-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-084626-856-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-084854-728-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-084854-728-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-085132-659-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-085132-659-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-085458-344-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-085458-344-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-085631-855-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-085631-855-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-091856-894-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-091856-894-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-092137-701-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-092137-701-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-092417-908-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-092417-908-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-092857-147-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-092857-147-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-095141-703-148167-lab/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261202-095141-703-148167-lab/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261205-133008-970-195773-lab-timeout2/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261205-133008-970-195773-lab-timeout2/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261205-134518-896-195773-lab-fault2/candidates.csv,raw/sensitive or non-data file
+ambulance-service/results/lab/run-20261205-134518-896-195773-lab-fault2/events.jsonl,raw/sensitive or non-data file
+ambulance-service/results/report-failover-v2/tables/reviewer_coverage.csv,raw/sensitive or non-data file
+ambulance-service/results/report-failover/tables/reviewer_coverage.csv,raw/sensitive or non-data file
+ambulance-service/results/report-load-v2/tables/reviewer_coverage.csv,raw/sensitive or non-data file
+ambulance-service/results/report-load/tables/reviewer_coverage.csv,raw/sensitive or non-data file
+ambulance-service/results/report-main-v2/figures/uat_scores.pdf,acceptance survey (not part of the paper)
+ambulance-service/results/report-main-v2/figures/uat_scores.png,acceptance survey (not part of the paper)
+ambulance-service/results/report-main-v2/tables/reviewer_coverage.csv,raw/sensitive or non-data file
+ambulance-service/results/report-main-v2/tables/uat_flags.csv,acceptance survey (not part of the paper)
+ambulance-service/results/report-main-v2/tables/uat_items.csv,acceptance survey (not part of the paper)
+ambulance-service/results/report-main-v2/tables/uat_occupation.csv,acceptance survey (not part of the paper)
+ambulance-service/results/report-main-v2/tables/uat_summary.csv,acceptance survey (not part of the paper)
+ambulance-service/results/report-main/figures/uat_scores.pdf,acceptance survey (not part of the paper)
+ambulance-service/results/report-main/figures/uat_scores.png,acceptance survey (not part of the paper)
+ambulance-service/results/report-main/tables/reviewer_coverage.csv,raw/sensitive or non-data file
+ambulance-service/results/report-main/tables/uat_flags.csv,acceptance survey (not part of the paper)
+ambulance-service/results/report-main/tables/uat_items.csv,acceptance survey (not part of the paper)
+ambulance-service/results/report-main/tables/uat_occupation.csv,acceptance survey (not part of the paper)
+ambulance-service/results/report-main/tables/uat_summary.csv,acceptance survey (not part of the paper)
+ambulance-service/results/stress/20261129-174047/calls.csv,has coordinate columns
+ambulance-service/results/stress/20261202-111046/calls.csv,has coordinate columns
+ambulance-service/results/stress/20261202-114755/calls.csv,has coordinate columns
+ambulance-service/results/stress/20261205-135423/calls.csv,has coordinate columns
+ambulance-service/results/stress/20261205-143906/calls.csv,has coordinate columns

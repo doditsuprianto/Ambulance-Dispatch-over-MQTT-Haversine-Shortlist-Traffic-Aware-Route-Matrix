@@ -1,0 +1,11 @@
+round,scenario,calls_answered,median_delay_ms,min_delay_ms,max_delay_ms,delay_variation_ms,tiphon_delay_class
+1,1,3,759.056,705.07,1031.649,,250 ms or more: not filled in
+1,2,3,745.213,701.543,765.085,13.843,250 ms or more: not filled in
+1,3,3,701.415,696.054,734.977,43.798,250 ms or more: not filled in
+1,4,3,692.494,687.526,702.66,8.921,250 ms or more: not filled in
+1,5,3,701.535,692.284,741.71,9.041,250 ms or more: not filled in
+1,6,3,692.329,689.9,695.843,9.206,250 ms or more: not filled in
+1,7,3,695.921,689.565,700.708,3.592,250 ms or more: not filled in
+1,8,3,702.645,697.62,708.972,6.724,250 ms or more: not filled in
+1,9,3,691.169,687.726,711.171,11.476,250 ms or more: not filled in
+1,10,3,685.077,679.093,686.203,6.092,250 ms or more: not filled in

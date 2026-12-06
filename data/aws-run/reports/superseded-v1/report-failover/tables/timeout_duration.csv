@@ -1,0 +1,2 @@
+quantity,n,mean,sd,ci95_low,ci95_high,median,p95,min,max
+offer to timeout (ms),3,20011.765,17.489,19968.319,20055.21,20002.939,20029.011,20000.447,20031.908

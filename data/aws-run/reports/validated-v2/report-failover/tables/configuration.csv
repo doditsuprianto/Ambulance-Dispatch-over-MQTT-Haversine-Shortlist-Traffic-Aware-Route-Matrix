@@ -1,0 +1,23 @@
+setting,20261205-133008-970-195773,20261205-134518-896-195773
+started,2026-12-05T13:30:09.485Z,2026-12-05T13:45:18.927Z
+application,ambulance-service 3.0.0,ambulance-service 3.0.0
+git commit,unknown,unknown
+Node.js,v20.20.2,v20.20.2
+operating system,Linux 7.0.0-1018-aws x64,Linux 7.0.0-1018-aws x64
+CPU,Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz,Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+CPU cores,2,2
+memory (GB),0.9,0.9
+data storage,memory,memory
+protocol profile,english,english
+synthetic routing,no,no
+routing provider,aws,aws
+Amazon Location Routes API,v2,v2
+AWS Region,ap-southeast-2,ap-southeast-2
+travel mode,Car,Car
+routing objective,FastestRoute,FastestRoute
+route direction,driver_to_patient,driver_to_patient
+shortlist size k,5,5
+offer timeout (ms),20000,20000
+missing-route policy,retain,retain
+fault injection,,drop_rank:1
+offer reservation,no,no

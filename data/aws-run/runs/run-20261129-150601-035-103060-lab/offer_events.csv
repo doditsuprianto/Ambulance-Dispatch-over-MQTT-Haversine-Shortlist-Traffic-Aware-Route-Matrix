@@ -1,0 +1,4 @@
+ts,ts_epoch_ms,run_id,call_id,request_id,scenario_id,scenario_call,event,driver_id,offer_no,round,trigger,eta_s,eta_source,timeout_ms,stale,ms_since_offer,ms_since_request
+2026-11-29T15:06:02.847Z,1795964762847,20261129-150601-035-103060,1,lab.20261129-150601-035-103060.s7.c1,7,1,offered,2,1,1,initial,171,aws_v2_depart_now,20000,,,279.027
+2026-11-29T15:06:22.858Z,1795964782858,20261129-150601-035-103060,1,lab.20261129-150601-035-103060.s7.c1,7,1,timeout,2,1,,,,,20000,,20010.853,20289.704
+2026-11-29T15:06:23.028Z,1795964783028,20261129-150601-035-103060,1,lab.20261129-150601-035-103060.s7.c1,7,1,offered,7,2,2,timeout,256,aws_v2_depart_now,20000,,,20459.14

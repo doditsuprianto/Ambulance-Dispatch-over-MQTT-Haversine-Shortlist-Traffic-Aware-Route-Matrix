@@ -1,0 +1,9 @@
+setting,request_no,requested_at,api,region,travel_mode,optimize_for,direction,traffic_option,depart_now,departure_time,elements,elements_ok,error,http_status,aws_request_id,attempts,pricing_bucket,data_source,latency_ms
+depart_now,1,2026-12-01T13:01:17.054Z,amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,not_sent,yes,,10,10,,200,14dc7003-63d2-40ca-bc45-f78ec84d91b8,1,Core,,583.28
+depart_next_07h_local,1,2026-12-01T13:01:17.638Z,amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,not_sent,no,2026-12-02T00:00:00.000Z,10,10,,200,313f692e-1e3f-47e5-a82e-7d5014948576,1,Core,,239.966
+depart_next_12h_local,1,2026-12-01T13:01:17.878Z,amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,not_sent,no,2026-12-02T05:00:00.000Z,10,10,,200,346c6470-978a-44db-9e96-811f985a9a86,1,Core,,199.033
+depart_next_17h_local,1,2026-12-01T13:01:18.077Z,amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,not_sent,no,2026-12-02T10:00:00.000Z,10,10,,200,ffdea240-47be-4a01-8f46-a15869068685,1,Core,,207.174
+depart_next_02h_local,1,2026-12-01T13:01:18.285Z,amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,not_sent,no,2026-12-01T19:00:00.000Z,10,10,,200,f6f34c70-cbc5-4dd5-9fcc-54c4f60ca4cc,1,Core,,177.895
+no_departure_time,1,2026-12-01T13:01:18.463Z,amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,not_sent,no,,10,10,,200,ac6a2144-9665-4657-a611-00c9eed5a08b,1,Core,,193.245
+depart_now_use_traffic,1,2026-12-01T13:01:18.656Z,amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,UseTrafficData,yes,,10,10,,200,08af59b7-c2ab-4052-b1fa-f108b5575f61,1,Core,,195.961
+depart_now_ignore_traffic,1,2026-12-01T13:01:18.852Z,amazon-location-routes-v2,ap-southeast-2,Car,FastestRoute,driver_to_patient,IgnoreTrafficData,yes,,10,10,,200,10e2502a-e020-4afb-98d0-f9cbbf4df986,1,Core,,173.224

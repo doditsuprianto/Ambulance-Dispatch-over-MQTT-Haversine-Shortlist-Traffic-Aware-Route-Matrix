@@ -1,0 +1,6 @@
+concurrent_calls,repetitions,calls_published,calls_recorded,assigned_in_window,assigned_late,no_driver_available,routing_failed,processing_failed,no_offer_other_state,assignment_rate_pct,reoffers,latency_median_ms,latency_p95_ms,latency_max_ms
+10,3,30,30,30,0,0,0,0,0,100.0,30,2039.0,2780.9,2790.0
+25,3,75,75,75,0,0,0,0,0,100.0,75,2641.0,3355.6,3503.0
+50,3,150,150,150,0,0,0,0,0,100.0,150,4180.5,4800.0,4949.0
+75,3,225,225,225,0,0,0,0,0,100.0,225,4786.0,6213.8,6448.0
+100,3,300,300,300,0,0,0,0,0,100.0,300,5841.0,7695.0,7891.0

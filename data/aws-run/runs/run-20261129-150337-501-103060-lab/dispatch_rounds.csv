@@ -1,0 +1,4 @@
+ts,ts_epoch_ms,run_id,call_id,request_id,scenario_id,scenario_call,round,trigger,fleet_category,eligible_drivers,shortlist_k,shortlist_size,excluded_driver_ids,selected_driver_id,selected_haversine_rank,tie_break,missing_route_policy,routing_status,routing_requests,elements_requested,elements_ok,elements_missing,routing_latency_ms,fault_injection
+2026-11-29T15:03:48.344Z,1795964628344,20261129-150337-501-103060,1,lab.20261129-150337-501-103060.s5.c1,5,1,1,initial,PSC,10,5,5,,1,2,eta_seconds,retain,ok,1,5,5,0,243.999,
+2026-11-29T15:04:04.934Z,1795964644934,20261129-150337-501-103060,2,lab.20261129-150337-501-103060.s5.c2,5,2,1,initial,PSC,10,5,5,,4,5,eta_seconds,retain,ok,1,5,5,0,201.812,
+2026-11-29T15:04:13.052Z,1795964653052,20261129-150337-501-103060,3,lab.20261129-150337-501-103060.s5.c3,5,3,1,initial,PSC,10,5,5,,2,1,eta_seconds,retain,ok,1,5,5,0,232.447,

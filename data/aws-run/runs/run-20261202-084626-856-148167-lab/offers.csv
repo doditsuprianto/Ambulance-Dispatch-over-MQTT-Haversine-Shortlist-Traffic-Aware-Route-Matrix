@@ -1,0 +1,4 @@
+run_id,call_id,request_id,scenario_id,scenario_call,offer_no,round,trigger,driver_id,offered_at,ms_since_request,eta_s,eta_source,outcome,outcome_at,ms_offer_to_outcome
+20261202-084626-856-148167,1,lab.20261202-084626-856-148167.s2.c1,2,1,1,1,initial,7,2026-12-02T08:46:38.654Z,304.478,210,aws_v2_depart_now,accept,2026-12-02T08:46:40.157Z,1502.295
+20261202-084626-856-148167,2,lab.20261202-084626-856-148167.s2.c2,2,2,1,1,initial,2,2026-12-02T08:46:43.438Z,244.311,184,aws_v2_depart_now,accept,2026-12-02T08:46:44.942Z,1503.912
+20261202-084626-856-148167,3,lab.20261202-084626-856-148167.s2.c3,2,3,1,1,initial,10,2026-12-02T08:46:48.147Z,167.682,289,aws_v2_depart_now,accept,2026-12-02T08:46:49.651Z,1504.404

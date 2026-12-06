@@ -1,0 +1,77 @@
+2026-12-05T14:39:08.328Z Stress test 20261205-143906 | stages 10,25,50,75,100 | repeats 3 | window 35 s | driver response: none
+2026-12-05T14:39:08.332Z Fleet PSC: { total: 11, available: 10 }
+2026-12-05T14:39:09.634Z Repeat 1 stage 1: publishing 10 concurrent call(s)
+2026-12-05T14:39:45.423Z   recorded 10/10 | assigned in window 10, late 0, never 0 | offers 20 (re-offers 10)
+2026-12-05T14:39:45.423Z   status at window end: WAITING_FOR_DRIVER=10
+2026-12-05T14:39:45.423Z   per-call latency ms: min 1739 median 2620 p95 2789.6 max 2790
+2026-12-05T14:39:45.614Z   cool-down 180 s
+2026-12-05T14:42:47.497Z Repeat 1 stage 2: publishing 25 concurrent call(s)
+2026-12-05T14:43:23.280Z   recorded 25/25 | assigned in window 25, late 0, never 0 | offers 50 (re-offers 25)
+2026-12-05T14:43:23.280Z   status at window end: WAITING_FOR_DRIVER=25
+2026-12-05T14:43:23.280Z   per-call latency ms: min 1867 median 2641 p95 3089.8 max 3092
+2026-12-05T14:43:23.476Z   cool-down 180 s
+2026-12-05T14:46:25.355Z Repeat 1 stage 3: publishing 50 concurrent call(s)
+2026-12-05T14:47:01.136Z   recorded 50/50 | assigned in window 50, late 0, never 0 | offers 100 (re-offers 50)
+2026-12-05T14:47:01.138Z   status at window end: WAITING_FOR_DRIVER=50
+2026-12-05T14:47:01.138Z   per-call latency ms: min 2910 median 4083.5 p95 4733 max 4887
+2026-12-05T14:47:01.341Z   cool-down 180 s
+2026-12-05T14:50:03.217Z Repeat 1 stage 4: publishing 75 concurrent call(s)
+2026-12-05T14:50:39.004Z   recorded 75/75 | assigned in window 75, late 0, never 0 | offers 150 (re-offers 75)
+2026-12-05T14:50:39.004Z   status at window end: WAITING_FOR_DRIVER=75
+2026-12-05T14:50:39.004Z   per-call latency ms: min 2882 median 4886 p95 6241 max 6448
+2026-12-05T14:50:39.202Z   cool-down 180 s
+2026-12-05T14:53:41.078Z Repeat 1 stage 5: publishing 100 concurrent call(s)
+2026-12-05T14:54:16.877Z   recorded 100/100 | assigned in window 100, late 0, never 0 | offers 200 (re-offers 100)
+2026-12-05T14:54:16.877Z   status at window end: WAITING_FOR_DRIVER=100
+2026-12-05T14:54:16.877Z   per-call latency ms: min 3218 median 5997 p95 7808.2 max 7891
+2026-12-05T14:54:17.082Z   cool-down 180 s
+2026-12-05T14:57:18.962Z Repeat 2 stage 1: publishing 10 concurrent call(s)
+2026-12-05T14:57:54.742Z   recorded 10/10 | assigned in window 10, late 0, never 0 | offers 20 (re-offers 10)
+2026-12-05T14:57:54.743Z   status at window end: WAITING_FOR_DRIVER=10
+2026-12-05T14:57:54.743Z   per-call latency ms: min 1587 median 2015 p95 2112.1 max 2167
+2026-12-05T14:57:54.943Z   cool-down 180 s
+2026-12-05T15:00:56.824Z Repeat 2 stage 2: publishing 25 concurrent call(s)
+2026-12-05T15:01:32.610Z   recorded 25/25 | assigned in window 25, late 0, never 0 | offers 50 (re-offers 25)
+2026-12-05T15:01:32.611Z   status at window end: WAITING_FOR_DRIVER=25
+2026-12-05T15:01:32.611Z   per-call latency ms: min 1903 median 3204 p95 3473.8 max 3503
+2026-12-05T15:01:32.809Z   cool-down 180 s
+2026-12-05T15:04:34.685Z Repeat 2 stage 3: publishing 50 concurrent call(s)
+2026-12-05T15:05:10.467Z   recorded 50/50 | assigned in window 50, late 0, never 0 | offers 100 (re-offers 50)
+2026-12-05T15:05:10.470Z   status at window end: WAITING_FOR_DRIVER=50
+2026-12-05T15:05:10.470Z   per-call latency ms: min 2305 median 4284 p95 4800 max 4949
+2026-12-05T15:05:10.676Z   cool-down 180 s
+2026-12-05T15:08:12.550Z Repeat 2 stage 4: publishing 75 concurrent call(s)
+2026-12-05T15:08:48.326Z   recorded 75/75 | assigned in window 75, late 0, never 0 | offers 150 (re-offers 75)
+2026-12-05T15:08:48.327Z   status at window end: WAITING_FOR_DRIVER=75
+2026-12-05T15:08:48.327Z   per-call latency ms: min 3115 median 4786 p95 6176 max 6323
+2026-12-05T15:08:48.533Z   cool-down 180 s
+2026-12-05T15:11:50.406Z Repeat 2 stage 5: publishing 100 concurrent call(s)
+2026-12-05T15:12:26.184Z   recorded 100/100 | assigned in window 100, late 0, never 0 | offers 200 (re-offers 100)
+2026-12-05T15:12:26.186Z   status at window end: WAITING_FOR_DRIVER=100
+2026-12-05T15:12:26.186Z   per-call latency ms: min 2947 median 5759 p95 7376 max 7466
+2026-12-05T15:12:26.397Z   cool-down 180 s
+2026-12-05T15:15:28.269Z Repeat 3 stage 1: publishing 10 concurrent call(s)
+2026-12-05T15:16:04.046Z   recorded 10/10 | assigned in window 10, late 0, never 0 | offers 20 (re-offers 10)
+2026-12-05T15:16:04.048Z   status at window end: WAITING_FOR_DRIVER=10
+2026-12-05T15:16:04.048Z   per-call latency ms: min 1595 median 2034.5 p95 2184 max 2184
+2026-12-05T15:16:04.257Z   cool-down 180 s
+2026-12-05T15:19:06.134Z Repeat 3 stage 2: publishing 25 concurrent call(s)
+2026-12-05T15:19:41.909Z   recorded 25/25 | assigned in window 25, late 0, never 0 | offers 50 (re-offers 25)
+2026-12-05T15:19:41.909Z   status at window end: WAITING_FOR_DRIVER=25
+2026-12-05T15:19:41.909Z   per-call latency ms: min 1904 median 2618 p95 3216 max 3347
+2026-12-05T15:19:42.119Z   cool-down 180 s
+2026-12-05T15:22:43.990Z Repeat 3 stage 3: publishing 50 concurrent call(s)
+2026-12-05T15:23:19.770Z   recorded 50/50 | assigned in window 50, late 0, never 0 | offers 100 (re-offers 50)
+2026-12-05T15:23:19.771Z   status at window end: WAITING_FOR_DRIVER=50
+2026-12-05T15:23:19.771Z   per-call latency ms: min 2355 median 4192 p95 4809.7 max 4830
+2026-12-05T15:23:19.982Z   cool-down 180 s
+2026-12-05T15:26:21.856Z Repeat 3 stage 4: publishing 75 concurrent call(s)
+2026-12-05T15:26:57.654Z   recorded 75/75 | assigned in window 75, late 0, never 0 | offers 150 (re-offers 75)
+2026-12-05T15:26:57.655Z   status at window end: WAITING_FOR_DRIVER=75
+2026-12-05T15:26:57.655Z   per-call latency ms: min 3090 median 4756 p95 6196 max 6196
+2026-12-05T15:26:57.874Z   cool-down 180 s
+2026-12-05T15:29:59.748Z Repeat 3 stage 5: publishing 100 concurrent call(s)
+2026-12-05T15:30:35.529Z   recorded 100/100 | assigned in window 100, late 0, never 0 | offers 200 (re-offers 100)
+2026-12-05T15:30:35.529Z   status at window end: WAITING_FOR_DRIVER=100
+2026-12-05T15:30:35.529Z   per-call latency ms: min 2841 median 5712.5 p95 7695 max 7843
+2026-12-05T15:30:35.749Z Results written to results/stress/20261205-143906

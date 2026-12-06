@@ -1,0 +1,7 @@
+quantity,n,mean,sd,ci95_low,ci95_high,median,p95,min,max
+scenario median delay (ms),1,179.402,,,,179.402,179.402,179.402,179.402
+delay variation between consecutive scenarios (ms),0,,,,,,,,
+all calls: receipt to first offer (ms),3,197.974,34.252,112.888,283.061,179.402,231.691,177.02,237.501
+all calls: receipt to end of processing (ms),3,199.022,33.724,115.247,282.797,179.705,232.137,179.399,237.963
+first call of each run (ms),1,237.501,,,,237.501,237.501,237.501,237.501
+all later calls (ms),2,178.211,1.684,163.078,193.344,178.211,179.283,177.02,179.402
