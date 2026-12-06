@@ -13,6 +13,7 @@ shortlist of *k* = 5 and sends only this shortlist to the Amazon Location Servic
 | Path | Content |
 |---|---|
 | `data/aws-run/` | Results of all runs on the AWS test host (merged V1 + V2), sanitized. See its README. |
+| `db/schema.sql` | Structure-only PostgreSQL schema (patients, ambulances, calls) used by the dispatch service; no data. |
 | `scripts/verify_paper_numbers.py` | Recomputes the headline numbers of the paper from the processed tables and fails if one differs. |
 | `src/` | *(to be added by the authors)* backend source code; see "Software" below. |
 
